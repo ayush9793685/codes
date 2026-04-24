@@ -1,0 +1,29 @@
+{
+  "total_unique_imports": 10,
+  "categorization": {
+    "classes": "project_internal",
+    "copy": "public_stdlib",
+    "entities": "project_internal",
+    "json": "public_stdlib",
+    "os": "public_stdlib",
+    "pygame": "public_thirdparty",
+    "random": "public_stdlib",
+    "scipy": "public_thirdparty",
+    "sys": "public_stdlib",
+    "traits": "public_thirdparty"
+  },
+  "project_internal": [
+    "classes",
+    "entities"
+  ],
+  "public": [
+    "copy",
+    "json",
+    "os",
+    "pygame",
+    "random",
+    "scipy",
+    "sys",
+    "traits"
+  ]
+}

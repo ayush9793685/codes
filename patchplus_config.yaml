@@ -1,0 +1,14 @@
+entrypoints:
+  - C:\Users\ayush\Downloads\super-mario-python-master\super-mario-python-master\main.py
+
+
+exclude_dirs:
+  - __pycache__
+  - .git
+  - tests
+  - venv
+  - migrations
+
+exclude_files:
+  - test_*.py
+  - "*_test.py"

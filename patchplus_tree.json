@@ -1,0 +1,1298 @@
+{
+  "name": "Project Root",
+  "path": "C:\\Users\\ayush\\OneDrive\\Documents\\Project Integrated chatbot\\codes",
+  "children": [
+    {
+      "name": "main.py",
+      "path": "..\\..\\..\\..\\Downloads\\super-mario-python-master\\super-mario-python-master\\main.py",
+      "type": "file",
+      "imports": [
+        [
+          "pygame",
+          0
+        ],
+        [
+          "classes.Dashboard",
+          0
+        ],
+        [
+          "classes.Level",
+          0
+        ],
+        [
+          "classes.Menu",
+          0
+        ],
+        [
+          "classes.Sound",
+          0
+        ],
+        [
+          "entities.Mario",
+          0
+        ]
+      ],
+      "children": [
+        {
+          "name": "Dashboard.py",
+          "path": "..\\..\\..\\..\\Downloads\\super-mario-python-master\\super-mario-python-master\\classes\\Dashboard.py",
+          "type": "file",
+          "imports": [
+            [
+              "pygame",
+              0
+            ],
+            [
+              "classes.Font",
+              0
+            ]
+          ],
+          "children": [
+            {
+              "name": "Font.py",
+              "path": "..\\..\\..\\..\\Downloads\\super-mario-python-master\\super-mario-python-master\\classes\\Font.py",
+              "type": "file",
+              "imports": [
+                [
+                  "classes.Spritesheet",
+                  0
+                ],
+                [
+                  "pygame",
+                  0
+                ]
+              ],
+              "children": [
+                {
+                  "name": "Spritesheet.py",
+                  "path": "..\\..\\..\\..\\Downloads\\super-mario-python-master\\super-mario-python-master\\classes\\Spritesheet.py",
+                  "type": "file",
+                  "imports": [
+                    [
+                      "pygame",
+                      0
+                    ]
+                  ],
+                  "children": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Level.py",
+          "path": "..\\..\\..\\..\\Downloads\\super-mario-python-master\\super-mario-python-master\\classes\\Level.py",
+          "type": "file",
+          "imports": [
+            [
+              "sys",
+              0
+            ],
+            [
+              "os",
+              0
+            ],
+            [
+              "json",
+              0
+            ],
+            [
+              "pygame",
+              0
+            ],
+            [
+              "classes.Sprites",
+              0
+            ],
+            [
+              "classes.Tile",
+              0
+            ],
+            [
+              "entities.Coin",
+              0
+            ],
+            [
+              "entities.CoinBrick",
+              0
+            ],
+            [
+              "entities.Goomba",
+              0
+            ],
+            [
+              "entities.Mushroom",
+              0
+            ],
+            [
+              "entities.Koopa",
+              0
+            ],
+            [
+              "entities.CoinBox",
+              0
+            ],
+            [
+              "entities.RandomBox",
+              0
+            ]
+          ],
+          "children": [
+            {
+              "name": "Sprites.py",
+              "path": "..\\..\\..\\..\\Downloads\\super-mario-python-master\\super-mario-python-master\\classes\\Sprites.py",
+              "type": "file",
+              "imports": [
+                [
+                  "json",
+                  0
+                ],
+                [
+                  "classes.Animation",
+                  0
+                ],
+                [
+                  "classes.Sprite",
+                  0
+                ],
+                [
+                  "classes.Spritesheet",
+                  0
+                ]
+              ],
+              "children": [
+                {
+                  "name": "Animation.py",
+                  "path": "..\\..\\..\\..\\Downloads\\super-mario-python-master\\super-mario-python-master\\classes\\Animation.py",
+                  "type": "file",
+                  "imports": [],
+                  "children": []
+                },
+                {
+                  "name": "Sprite.py",
+                  "path": "..\\..\\..\\..\\Downloads\\super-mario-python-master\\super-mario-python-master\\classes\\Sprite.py",
+                  "type": "file",
+                  "imports": [],
+                  "children": []
+                },
+                {
+                  "name": "Spritesheet.py",
+                  "path": "..\\..\\..\\..\\Downloads\\super-mario-python-master\\super-mario-python-master\\classes\\Spritesheet.py",
+                  "type": "file",
+                  "imports": [
+                    [
+                      "pygame",
+                      0
+                    ]
+                  ],
+                  "children": []
+                }
+              ]
+            },
+            {
+              "name": "Tile.py",
+              "path": "..\\..\\..\\..\\Downloads\\super-mario-python-master\\super-mario-python-master\\classes\\Tile.py",
+              "type": "file",
+              "imports": [
+                [
+                  "pygame",
+                  0
+                ]
+              ],
+              "children": []
+            },
+            {
+              "name": "Coin.py",
+              "path": "..\\..\\..\\..\\Downloads\\super-mario-python-master\\super-mario-python-master\\entities\\Coin.py",
+              "type": "file",
+              "imports": [
+                [
+                  "copy",
+                  0
+                ],
+                [
+                  "entities.EntityBase",
+                  0
+                ]
+              ],
+              "children": [
+                {
+                  "name": "EntityBase.py",
+                  "path": "..\\..\\..\\..\\Downloads\\super-mario-python-master\\super-mario-python-master\\entities\\EntityBase.py",
+                  "type": "file",
+                  "imports": [
+                    [
+                      "pygame",
+                      0
+                    ],
+                    [
+                      "classes.Maths",
+                      0
+                    ]
+                  ],
+                  "children": [
+                    {
+                      "name": "Maths.py",
+                      "path": "..\\..\\..\\..\\Downloads\\super-mario-python-master\\super-mario-python-master\\classes\\Maths.py",
+                      "type": "file",
+                      "imports": [],
+                      "children": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "CoinBrick.py",
+              "path": "..\\..\\..\\..\\Downloads\\super-mario-python-master\\super-mario-python-master\\entities\\CoinBrick.py",
+              "type": "file",
+              "imports": [
+                [
+                  "copy",
+                  0
+                ],
+                [
+                  "entities.EntityBase",
+                  0
+                ],
+                [
+                  "entities.Item",
+                  0
+                ]
+              ],
+              "children": [
+                {
+                  "name": "EntityBase.py",
+                  "path": "..\\..\\..\\..\\Downloads\\super-mario-python-master\\super-mario-python-master\\entities\\EntityBase.py",
+                  "type": "file",
+                  "imports": [
+                    [
+                      "pygame",
+                      0
+                    ],
+                    [
+                      "classes.Maths",
+                      0
+                    ]
+                  ],
+                  "children": [
+                    {
+                      "name": "Maths.py",
+                      "path": "..\\..\\..\\..\\Downloads\\super-mario-python-master\\super-mario-python-master\\classes\\Maths.py",
+                      "type": "file",
+                      "imports": [],
+                      "children": []
+                    }
+                  ]
+                },
+                {
+                  "name": "Item.py",
+                  "path": "..\\..\\..\\..\\Downloads\\super-mario-python-master\\super-mario-python-master\\entities\\Item.py",
+                  "type": "file",
+                  "imports": [
+                    [
+                      "copy",
+                      0
+                    ],
+                    [
+                      "classes.Dashboard",
+                      0
+                    ],
+                    [
+                      "classes.Maths",
+                      0
+                    ]
+                  ],
+                  "children": [
+                    {
+                      "name": "Dashboard.py",
+                      "path": "..\\..\\..\\..\\Downloads\\super-mario-python-master\\super-mario-python-master\\classes\\Dashboard.py",
+                      "type": "file",
+                      "imports": [
+                        [
+                          "pygame",
+                          0
+                        ],
+                        [
+                          "classes.Font",
+                          0
+                        ]
+                      ],
+                      "children": [
+                        {
+                          "name": "Font.py",
+                          "path": "..\\..\\..\\..\\Downloads\\super-mario-python-master\\super-mario-python-master\\classes\\Font.py",
+                          "type": "file",
+                          "imports": [
+                            [
+                              "classes.Spritesheet",
+                              0
+                            ],
+                            [
+                              "pygame",
+                              0
+                            ]
+                          ],
+                          "children": [
+                            {
+                              "name": "Spritesheet.py",
+                              "path": "..\\..\\..\\..\\Downloads\\super-mario-python-master\\super-mario-python-master\\classes\\Spritesheet.py",
+                              "type": "file",
+                              "imports": [
+                                [
+                                  "pygame",
+                                  0
+                                ]
+                              ],
+                              "children": []
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "name": "Maths.py",
+                      "path": "..\\..\\..\\..\\Downloads\\super-mario-python-master\\super-mario-python-master\\classes\\Maths.py",
+                      "type": "file",
+                      "imports": [],
+                      "children": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "Goomba.py",
+              "path": "..\\..\\..\\..\\Downloads\\super-mario-python-master\\super-mario-python-master\\entities\\Goomba.py",
+              "type": "file",
+              "imports": [
+                [
+                  "classes.Animation",
+                  0
+                ],
+                [
+                  "classes.Collider",
+                  0
+                ],
+                [
+                  "classes.EntityCollider",
+                  0
+                ],
+                [
+                  "classes.Maths",
+                  0
+                ],
+                [
+                  "entities.EntityBase",
+                  0
+                ],
+                [
+                  "traits.leftrightwalk",
+                  0
+                ]
+              ],
+              "children": [
+                {
+                  "name": "Animation.py",
+                  "path": "..\\..\\..\\..\\Downloads\\super-mario-python-master\\super-mario-python-master\\classes\\Animation.py",
+                  "type": "file",
+                  "imports": [],
+                  "children": []
+                },
+                {
+                  "name": "Collider.py",
+                  "path": "..\\..\\..\\..\\Downloads\\super-mario-python-master\\super-mario-python-master\\classes\\Collider.py",
+                  "type": "file",
+                  "imports": [],
+                  "children": []
+                },
+                {
+                  "name": "EntityCollider.py",
+                  "path": "..\\..\\..\\..\\Downloads\\super-mario-python-master\\super-mario-python-master\\classes\\EntityCollider.py",
+                  "type": "file",
+                  "imports": [],
+                  "children": []
+                },
+                {
+                  "name": "Maths.py",
+                  "path": "..\\..\\..\\..\\Downloads\\super-mario-python-master\\super-mario-python-master\\classes\\Maths.py",
+                  "type": "file",
+                  "imports": [],
+                  "children": []
+                },
+                {
+                  "name": "EntityBase.py",
+                  "path": "..\\..\\..\\..\\Downloads\\super-mario-python-master\\super-mario-python-master\\entities\\EntityBase.py",
+                  "type": "file",
+                  "imports": [
+                    [
+                      "pygame",
+                      0
+                    ],
+                    [
+                      "classes.Maths",
+                      0
+                    ]
+                  ],
+                  "children": [
+                    {
+                      "name": "Maths.py",
+                      "path": "..\\..\\..\\..\\Downloads\\super-mario-python-master\\super-mario-python-master\\classes\\Maths.py",
+                      "type": "file",
+                      "imports": [],
+                      "children": []
+                    }
+                  ]
+                },
+                {
+                  "name": "leftrightwalk.py",
+                  "path": "..\\..\\..\\..\\Downloads\\super-mario-python-master\\super-mario-python-master\\traits\\leftrightwalk.py",
+                  "type": "file",
+                  "imports": [
+                    [
+                      "random",
+                      0
+                    ],
+                    [
+                      "classes.Collider",
+                      0
+                    ]
+                  ],
+                  "children": [
+                    {
+                      "name": "Collider.py",
+                      "path": "..\\..\\..\\..\\Downloads\\super-mario-python-master\\super-mario-python-master\\classes\\Collider.py",
+                      "type": "file",
+                      "imports": [],
+                      "children": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "Mushroom.py",
+              "path": "..\\..\\..\\..\\Downloads\\super-mario-python-master\\super-mario-python-master\\entities\\Mushroom.py",
+              "type": "file",
+              "imports": [
+                [
+                  "classes.Animation",
+                  0
+                ],
+                [
+                  "classes.Maths",
+                  0
+                ],
+                [
+                  "entities.EntityBase",
+                  0
+                ],
+                [
+                  "traits.leftrightwalk",
+                  0
+                ],
+                [
+                  "classes.Collider",
+                  0
+                ],
+                [
+                  "classes.EntityCollider",
+                  0
+                ]
+              ],
+              "children": [
+                {
+                  "name": "Animation.py",
+                  "path": "..\\..\\..\\..\\Downloads\\super-mario-python-master\\super-mario-python-master\\classes\\Animation.py",
+                  "type": "file",
+                  "imports": [],
+                  "children": []
+                },
+                {
+                  "name": "Maths.py",
+                  "path": "..\\..\\..\\..\\Downloads\\super-mario-python-master\\super-mario-python-master\\classes\\Maths.py",
+                  "type": "file",
+                  "imports": [],
+                  "children": []
+                },
+                {
+                  "name": "EntityBase.py",
+                  "path": "..\\..\\..\\..\\Downloads\\super-mario-python-master\\super-mario-python-master\\entities\\EntityBase.py",
+                  "type": "file",
+                  "imports": [
+                    [
+                      "pygame",
+                      0
+                    ],
+                    [
+                      "classes.Maths",
+                      0
+                    ]
+                  ],
+                  "children": [
+                    {
+                      "name": "Maths.py",
+                      "path": "..\\..\\..\\..\\Downloads\\super-mario-python-master\\super-mario-python-master\\classes\\Maths.py",
+                      "type": "file",
+                      "imports": [],
+                      "children": []
+                    }
+                  ]
+                },
+                {
+                  "name": "leftrightwalk.py",
+                  "path": "..\\..\\..\\..\\Downloads\\super-mario-python-master\\super-mario-python-master\\traits\\leftrightwalk.py",
+                  "type": "file",
+                  "imports": [
+                    [
+                      "random",
+                      0
+                    ],
+                    [
+                      "classes.Collider",
+                      0
+                    ]
+                  ],
+                  "children": [
+                    {
+                      "name": "Collider.py",
+                      "path": "..\\..\\..\\..\\Downloads\\super-mario-python-master\\super-mario-python-master\\classes\\Collider.py",
+                      "type": "file",
+                      "imports": [],
+                      "children": []
+                    }
+                  ]
+                },
+                {
+                  "name": "Collider.py",
+                  "path": "..\\..\\..\\..\\Downloads\\super-mario-python-master\\super-mario-python-master\\classes\\Collider.py",
+                  "type": "file",
+                  "imports": [],
+                  "children": []
+                },
+                {
+                  "name": "EntityCollider.py",
+                  "path": "..\\..\\..\\..\\Downloads\\super-mario-python-master\\super-mario-python-master\\classes\\EntityCollider.py",
+                  "type": "file",
+                  "imports": [],
+                  "children": []
+                }
+              ]
+            },
+            {
+              "name": "Koopa.py",
+              "path": "..\\..\\..\\..\\Downloads\\super-mario-python-master\\super-mario-python-master\\entities\\Koopa.py",
+              "type": "file",
+              "imports": [
+                [
+                  "pygame",
+                  0
+                ],
+                [
+                  "classes.Animation",
+                  0
+                ],
+                [
+                  "classes.Collider",
+                  0
+                ],
+                [
+                  "classes.EntityCollider",
+                  0
+                ],
+                [
+                  "classes.Maths",
+                  0
+                ],
+                [
+                  "entities.EntityBase",
+                  0
+                ],
+                [
+                  "traits.leftrightwalk",
+                  0
+                ]
+              ],
+              "children": [
+                {
+                  "name": "Animation.py",
+                  "path": "..\\..\\..\\..\\Downloads\\super-mario-python-master\\super-mario-python-master\\classes\\Animation.py",
+                  "type": "file",
+                  "imports": [],
+                  "children": []
+                },
+                {
+                  "name": "Collider.py",
+                  "path": "..\\..\\..\\..\\Downloads\\super-mario-python-master\\super-mario-python-master\\classes\\Collider.py",
+                  "type": "file",
+                  "imports": [],
+                  "children": []
+                },
+                {
+                  "name": "EntityCollider.py",
+                  "path": "..\\..\\..\\..\\Downloads\\super-mario-python-master\\super-mario-python-master\\classes\\EntityCollider.py",
+                  "type": "file",
+                  "imports": [],
+                  "children": []
+                },
+                {
+                  "name": "Maths.py",
+                  "path": "..\\..\\..\\..\\Downloads\\super-mario-python-master\\super-mario-python-master\\classes\\Maths.py",
+                  "type": "file",
+                  "imports": [],
+                  "children": []
+                },
+                {
+                  "name": "EntityBase.py",
+                  "path": "..\\..\\..\\..\\Downloads\\super-mario-python-master\\super-mario-python-master\\entities\\EntityBase.py",
+                  "type": "file",
+                  "imports": [
+                    [
+                      "pygame",
+                      0
+                    ],
+                    [
+                      "classes.Maths",
+                      0
+                    ]
+                  ],
+                  "children": [
+                    {
+                      "name": "Maths.py",
+                      "path": "..\\..\\..\\..\\Downloads\\super-mario-python-master\\super-mario-python-master\\classes\\Maths.py",
+                      "type": "file",
+                      "imports": [],
+                      "children": []
+                    }
+                  ]
+                },
+                {
+                  "name": "leftrightwalk.py",
+                  "path": "..\\..\\..\\..\\Downloads\\super-mario-python-master\\super-mario-python-master\\traits\\leftrightwalk.py",
+                  "type": "file",
+                  "imports": [
+                    [
+                      "random",
+                      0
+                    ],
+                    [
+                      "classes.Collider",
+                      0
+                    ]
+                  ],
+                  "children": [
+                    {
+                      "name": "Collider.py",
+                      "path": "..\\..\\..\\..\\Downloads\\super-mario-python-master\\super-mario-python-master\\classes\\Collider.py",
+                      "type": "file",
+                      "imports": [],
+                      "children": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "CoinBox.py",
+              "path": "..\\..\\..\\..\\Downloads\\super-mario-python-master\\super-mario-python-master\\entities\\CoinBox.py",
+              "type": "file",
+              "imports": [
+                [
+                  "copy",
+                  0
+                ],
+                [
+                  "entities.EntityBase",
+                  0
+                ],
+                [
+                  "entities.Item",
+                  0
+                ]
+              ],
+              "children": [
+                {
+                  "name": "EntityBase.py",
+                  "path": "..\\..\\..\\..\\Downloads\\super-mario-python-master\\super-mario-python-master\\entities\\EntityBase.py",
+                  "type": "file",
+                  "imports": [
+                    [
+                      "pygame",
+                      0
+                    ],
+                    [
+                      "classes.Maths",
+                      0
+                    ]
+                  ],
+                  "children": [
+                    {
+                      "name": "Maths.py",
+                      "path": "..\\..\\..\\..\\Downloads\\super-mario-python-master\\super-mario-python-master\\classes\\Maths.py",
+                      "type": "file",
+                      "imports": [],
+                      "children": []
+                    }
+                  ]
+                },
+                {
+                  "name": "Item.py",
+                  "path": "..\\..\\..\\..\\Downloads\\super-mario-python-master\\super-mario-python-master\\entities\\Item.py",
+                  "type": "file",
+                  "imports": [
+                    [
+                      "copy",
+                      0
+                    ],
+                    [
+                      "classes.Dashboard",
+                      0
+                    ],
+                    [
+                      "classes.Maths",
+                      0
+                    ]
+                  ],
+                  "children": [
+                    {
+                      "name": "Dashboard.py",
+                      "path": "..\\..\\..\\..\\Downloads\\super-mario-python-master\\super-mario-python-master\\classes\\Dashboard.py",
+                      "type": "file",
+                      "imports": [
+                        [
+                          "pygame",
+                          0
+                        ],
+                        [
+                          "classes.Font",
+                          0
+                        ]
+                      ],
+                      "children": [
+                        {
+                          "name": "Font.py",
+                          "path": "..\\..\\..\\..\\Downloads\\super-mario-python-master\\super-mario-python-master\\classes\\Font.py",
+                          "type": "file",
+                          "imports": [
+                            [
+                              "classes.Spritesheet",
+                              0
+                            ],
+                            [
+                              "pygame",
+                              0
+                            ]
+                          ],
+                          "children": [
+                            {
+                              "name": "Spritesheet.py",
+                              "path": "..\\..\\..\\..\\Downloads\\super-mario-python-master\\super-mario-python-master\\classes\\Spritesheet.py",
+                              "type": "file",
+                              "imports": [
+                                [
+                                  "pygame",
+                                  0
+                                ]
+                              ],
+                              "children": []
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "name": "Maths.py",
+                      "path": "..\\..\\..\\..\\Downloads\\super-mario-python-master\\super-mario-python-master\\classes\\Maths.py",
+                      "type": "file",
+                      "imports": [],
+                      "children": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "RandomBox.py",
+              "path": "..\\..\\..\\..\\Downloads\\super-mario-python-master\\super-mario-python-master\\entities\\RandomBox.py",
+              "type": "file",
+              "imports": [
+                [
+                  "copy",
+                  0
+                ],
+                [
+                  "entities.EntityBase",
+                  0
+                ]
+              ],
+              "children": [
+                {
+                  "name": "EntityBase.py",
+                  "path": "..\\..\\..\\..\\Downloads\\super-mario-python-master\\super-mario-python-master\\entities\\EntityBase.py",
+                  "type": "file",
+                  "imports": [
+                    [
+                      "pygame",
+                      0
+                    ],
+                    [
+                      "classes.Maths",
+                      0
+                    ]
+                  ],
+                  "children": [
+                    {
+                      "name": "Maths.py",
+                      "path": "..\\..\\..\\..\\Downloads\\super-mario-python-master\\super-mario-python-master\\classes\\Maths.py",
+                      "type": "file",
+                      "imports": [],
+                      "children": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Menu.py",
+          "path": "..\\..\\..\\..\\Downloads\\super-mario-python-master\\super-mario-python-master\\classes\\Menu.py",
+          "type": "file",
+          "imports": [
+            [
+              "json",
+              0
+            ],
+            [
+              "sys",
+              0
+            ],
+            [
+              "os",
+              0
+            ],
+            [
+              "pygame",
+              0
+            ],
+            [
+              "classes.Spritesheet",
+              0
+            ]
+          ],
+          "children": [
+            {
+              "name": "Spritesheet.py",
+              "path": "..\\..\\..\\..\\Downloads\\super-mario-python-master\\super-mario-python-master\\classes\\Spritesheet.py",
+              "type": "file",
+              "imports": [
+                [
+                  "pygame",
+                  0
+                ]
+              ],
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Sound.py",
+          "path": "..\\..\\..\\..\\Downloads\\super-mario-python-master\\super-mario-python-master\\classes\\Sound.py",
+          "type": "file",
+          "imports": [
+            [
+              "pygame",
+              0
+            ]
+          ],
+          "children": []
+        },
+        {
+          "name": "Mario.py",
+          "path": "..\\..\\..\\..\\Downloads\\super-mario-python-master\\super-mario-python-master\\entities\\Mario.py",
+          "type": "file",
+          "imports": [
+            [
+              "pygame",
+              0
+            ],
+            [
+              "classes.Animation",
+              0
+            ],
+            [
+              "classes.Camera",
+              0
+            ],
+            [
+              "classes.Collider",
+              0
+            ],
+            [
+              "classes.EntityCollider",
+              0
+            ],
+            [
+              "classes.Input",
+              0
+            ],
+            [
+              "classes.Sprites",
+              0
+            ],
+            [
+              "entities.EntityBase",
+              0
+            ],
+            [
+              "entities.Mushroom",
+              0
+            ],
+            [
+              "traits.bounce",
+              0
+            ],
+            [
+              "traits.go",
+              0
+            ],
+            [
+              "traits.jump",
+              0
+            ],
+            [
+              "classes.Pause",
+              0
+            ]
+          ],
+          "children": [
+            {
+              "name": "Animation.py",
+              "path": "..\\..\\..\\..\\Downloads\\super-mario-python-master\\super-mario-python-master\\classes\\Animation.py",
+              "type": "file",
+              "imports": [],
+              "children": []
+            },
+            {
+              "name": "Camera.py",
+              "path": "..\\..\\..\\..\\Downloads\\super-mario-python-master\\super-mario-python-master\\classes\\Camera.py",
+              "type": "file",
+              "imports": [
+                [
+                  "classes.Maths",
+                  0
+                ]
+              ],
+              "children": [
+                {
+                  "name": "Maths.py",
+                  "path": "..\\..\\..\\..\\Downloads\\super-mario-python-master\\super-mario-python-master\\classes\\Maths.py",
+                  "type": "file",
+                  "imports": [],
+                  "children": []
+                }
+              ]
+            },
+            {
+              "name": "Collider.py",
+              "path": "..\\..\\..\\..\\Downloads\\super-mario-python-master\\super-mario-python-master\\classes\\Collider.py",
+              "type": "file",
+              "imports": [],
+              "children": []
+            },
+            {
+              "name": "EntityCollider.py",
+              "path": "..\\..\\..\\..\\Downloads\\super-mario-python-master\\super-mario-python-master\\classes\\EntityCollider.py",
+              "type": "file",
+              "imports": [],
+              "children": []
+            },
+            {
+              "name": "Input.py",
+              "path": "..\\..\\..\\..\\Downloads\\super-mario-python-master\\super-mario-python-master\\classes\\Input.py",
+              "type": "file",
+              "imports": [
+                [
+                  "pygame",
+                  0
+                ],
+                [
+                  "pygame.locals",
+                  0
+                ],
+                [
+                  "sys",
+                  0
+                ]
+              ],
+              "children": []
+            },
+            {
+              "name": "Sprites.py",
+              "path": "..\\..\\..\\..\\Downloads\\super-mario-python-master\\super-mario-python-master\\classes\\Sprites.py",
+              "type": "file",
+              "imports": [
+                [
+                  "json",
+                  0
+                ],
+                [
+                  "classes.Animation",
+                  0
+                ],
+                [
+                  "classes.Sprite",
+                  0
+                ],
+                [
+                  "classes.Spritesheet",
+                  0
+                ]
+              ],
+              "children": [
+                {
+                  "name": "Animation.py",
+                  "path": "..\\..\\..\\..\\Downloads\\super-mario-python-master\\super-mario-python-master\\classes\\Animation.py",
+                  "type": "file",
+                  "imports": [],
+                  "children": []
+                },
+                {
+                  "name": "Sprite.py",
+                  "path": "..\\..\\..\\..\\Downloads\\super-mario-python-master\\super-mario-python-master\\classes\\Sprite.py",
+                  "type": "file",
+                  "imports": [],
+                  "children": []
+                },
+                {
+                  "name": "Spritesheet.py",
+                  "path": "..\\..\\..\\..\\Downloads\\super-mario-python-master\\super-mario-python-master\\classes\\Spritesheet.py",
+                  "type": "file",
+                  "imports": [
+                    [
+                      "pygame",
+                      0
+                    ]
+                  ],
+                  "children": []
+                }
+              ]
+            },
+            {
+              "name": "EntityBase.py",
+              "path": "..\\..\\..\\..\\Downloads\\super-mario-python-master\\super-mario-python-master\\entities\\EntityBase.py",
+              "type": "file",
+              "imports": [
+                [
+                  "pygame",
+                  0
+                ],
+                [
+                  "classes.Maths",
+                  0
+                ]
+              ],
+              "children": [
+                {
+                  "name": "Maths.py",
+                  "path": "..\\..\\..\\..\\Downloads\\super-mario-python-master\\super-mario-python-master\\classes\\Maths.py",
+                  "type": "file",
+                  "imports": [],
+                  "children": []
+                }
+              ]
+            },
+            {
+              "name": "Mushroom.py",
+              "path": "..\\..\\..\\..\\Downloads\\super-mario-python-master\\super-mario-python-master\\entities\\Mushroom.py",
+              "type": "file",
+              "imports": [
+                [
+                  "classes.Animation",
+                  0
+                ],
+                [
+                  "classes.Maths",
+                  0
+                ],
+                [
+                  "entities.EntityBase",
+                  0
+                ],
+                [
+                  "traits.leftrightwalk",
+                  0
+                ],
+                [
+                  "classes.Collider",
+                  0
+                ],
+                [
+                  "classes.EntityCollider",
+                  0
+                ]
+              ],
+              "children": [
+                {
+                  "name": "Animation.py",
+                  "path": "..\\..\\..\\..\\Downloads\\super-mario-python-master\\super-mario-python-master\\classes\\Animation.py",
+                  "type": "file",
+                  "imports": [],
+                  "children": []
+                },
+                {
+                  "name": "Maths.py",
+                  "path": "..\\..\\..\\..\\Downloads\\super-mario-python-master\\super-mario-python-master\\classes\\Maths.py",
+                  "type": "file",
+                  "imports": [],
+                  "children": []
+                },
+                {
+                  "name": "EntityBase.py",
+                  "path": "..\\..\\..\\..\\Downloads\\super-mario-python-master\\super-mario-python-master\\entities\\EntityBase.py",
+                  "type": "file",
+                  "imports": [
+                    [
+                      "pygame",
+                      0
+                    ],
+                    [
+                      "classes.Maths",
+                      0
+                    ]
+                  ],
+                  "children": [
+                    {
+                      "name": "Maths.py",
+                      "path": "..\\..\\..\\..\\Downloads\\super-mario-python-master\\super-mario-python-master\\classes\\Maths.py",
+                      "type": "file",
+                      "imports": [],
+                      "children": []
+                    }
+                  ]
+                },
+                {
+                  "name": "leftrightwalk.py",
+                  "path": "..\\..\\..\\..\\Downloads\\super-mario-python-master\\super-mario-python-master\\traits\\leftrightwalk.py",
+                  "type": "file",
+                  "imports": [
+                    [
+                      "random",
+                      0
+                    ],
+                    [
+                      "classes.Collider",
+                      0
+                    ]
+                  ],
+                  "children": [
+                    {
+                      "name": "Collider.py",
+                      "path": "..\\..\\..\\..\\Downloads\\super-mario-python-master\\super-mario-python-master\\classes\\Collider.py",
+                      "type": "file",
+                      "imports": [],
+                      "children": []
+                    }
+                  ]
+                },
+                {
+                  "name": "Collider.py",
+                  "path": "..\\..\\..\\..\\Downloads\\super-mario-python-master\\super-mario-python-master\\classes\\Collider.py",
+                  "type": "file",
+                  "imports": [],
+                  "children": []
+                },
+                {
+                  "name": "EntityCollider.py",
+                  "path": "..\\..\\..\\..\\Downloads\\super-mario-python-master\\super-mario-python-master\\classes\\EntityCollider.py",
+                  "type": "file",
+                  "imports": [],
+                  "children": []
+                }
+              ]
+            },
+            {
+              "name": "bounce.py",
+              "path": "..\\..\\..\\..\\Downloads\\super-mario-python-master\\super-mario-python-master\\traits\\bounce.py",
+              "type": "file",
+              "imports": [],
+              "children": []
+            },
+            {
+              "name": "go.py",
+              "path": "..\\..\\..\\..\\Downloads\\super-mario-python-master\\super-mario-python-master\\traits\\go.py",
+              "type": "file",
+              "imports": [
+                [
+                  "pygame.transform",
+                  0
+                ]
+              ],
+              "children": []
+            },
+            {
+              "name": "jump.py",
+              "path": "..\\..\\..\\..\\Downloads\\super-mario-python-master\\super-mario-python-master\\traits\\jump.py",
+              "type": "file",
+              "imports": [],
+              "children": []
+            },
+            {
+              "name": "Pause.py",
+              "path": "..\\..\\..\\..\\Downloads\\super-mario-python-master\\super-mario-python-master\\classes\\Pause.py",
+              "type": "file",
+              "imports": [
+                [
+                  "pygame",
+                  0
+                ],
+                [
+                  "sys",
+                  0
+                ],
+                [
+                  "classes.Spritesheet",
+                  0
+                ],
+                [
+                  "classes.GaussianBlur",
+                  0
+                ]
+              ],
+              "children": [
+                {
+                  "name": "Spritesheet.py",
+                  "path": "..\\..\\..\\..\\Downloads\\super-mario-python-master\\super-mario-python-master\\classes\\Spritesheet.py",
+                  "type": "file",
+                  "imports": [
+                    [
+                      "pygame",
+                      0
+                    ]
+                  ],
+                  "children": []
+                },
+                {
+                  "name": "GaussianBlur.py",
+                  "path": "..\\..\\..\\..\\Downloads\\super-mario-python-master\\super-mario-python-master\\classes\\GaussianBlur.py",
+                  "type": "file",
+                  "imports": [
+                    [
+                      "pygame",
+                      0
+                    ],
+                    [
+                      "scipy.ndimage.filters",
+                      0
+                    ]
+                  ],
+                  "children": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,584 @@
+[
+  {
+    "file": "..\\..\\..\\..\\Downloads\\super-mario-python-master\\super-mario-python-master\\classes\\Dashboard.py",
+    "issues": [
+      {
+        "type": "bad_practice",
+        "severity": "medium",
+        "description": "The class `Dashboard` inherits from `Font` but does not check if the parent class is properly initialized before using its methods. This can lead to attribute errors if the parent class is not properly initialized.",
+        "line_range": "3-3",
+        "suggestion": "Call `super().__init__(filePath, size)` in the `__init__` method of the `Dashboard` class to ensure the parent class is properly initialized."
+      },
+      {
+        "type": "bad_practice",
+        "severity": "medium",
+        "description": "The `update` method is not thread-safe. If multiple threads access this method simultaneously, it may lead to unexpected behavior or crashes.",
+        "line_range": "14-27",
+        "suggestion": "Use a lock or a thread-safe approach to ensure that the `update` method is executed safely in a multi-threaded environment."
+      },
+      {
+        "type": "logic_bug",
+        "severity": "low",
+        "description": "The `ticks` variable is incremented every frame, but it is reset to 0 when it reaches 60. This means that the `time` variable will not be incremented correctly if the frame rate is not 60 FPS.",
+        "line_range": "23-24",
+        "suggestion": "Consider using a more accurate way to measure time, such as using the `pygame.time.get_ticks()` function."
+      },
+      {
+        "type": "bad_practice",
+        "severity": "low",
+        "description": "The `drawText` method uses a for loop to draw each character of the text. This can be inefficient for long text strings. Consider using a more efficient approach, such as using a sprite sheet or a font rendering library.",
+        "line_range": "34-41",
+        "suggestion": "Use a more efficient approach to draw text, such as using a sprite sheet or a font rendering library."
+      }
+    ],
+    "summary": "Combined analysis from chunks."
+  },
+  {
+    "file": "..\\..\\..\\..\\Downloads\\super-mario-python-master\\super-mario-python-master\\classes\\Font.py",
+    "issues": [
+      {
+        "type": "bad_practice",
+        "severity": "medium",
+        "description": "Hardcoded secrets: The use of hardcoded secrets (e.g., colorkey=pygame.color.Color(0, 0, 0)) can be a security risk if an attacker can access the code.",
+        "line_range": "13-14",
+        "suggestion": "Consider using environment variables or a secure configuration file to store sensitive data."
+      }
+    ],
+    "summary": "Combined analysis from chunks."
+  },
+  {
+    "file": "..\\..\\..\\..\\Downloads\\super-mario-python-master\\super-mario-python-master\\classes\\Spritesheet.py",
+    "issues": [
+      {
+        "type": "bad_practice",
+        "severity": "medium",
+        "description": "The use of `SystemExit` exception is not recommended. It's better to use a custom exception or a more specific exception.",
+        "line_range": "9-9",
+        "suggestion": "Replace `SystemExit` with a custom exception or a more specific exception."
+      }
+    ],
+    "summary": "Combined analysis from chunks."
+  },
+  {
+    "file": "..\\..\\..\\..\\Downloads\\super-mario-python-master\\super-mario-python-master\\classes\\Level.py",
+    "issues": [
+      {
+        "type": "bad_practice",
+        "severity": "medium",
+        "description": "The `loadEntities` method does not validate the data loaded from the JSON file, which could lead to unexpected behavior or errors if the data is malformed. Consider adding input validation and error handling.",
+        "line_range": "lines 43-49",
+        "suggestion": "Use try-except blocks to catch specific exceptions and handle them accordingly. Validate the data before loading it into the level."
+      },
+      {
+        "type": "bad_practice",
+        "severity": "medium",
+        "description": "The `loadLayers` method does not validate the data loaded from the JSON file, which could lead to unexpected behavior or errors if the data is malformed. Consider adding input validation and error handling.",
+        "line_range": "lines 63-73",
+        "suggestion": "Use try-except blocks to catch specific exceptions and handle them accordingly. Validate the data before loading it into the level."
+      },
+      {
+        "type": "bad_practice",
+        "severity": "medium",
+        "description": "The `loadObjects` method does not validate the data loaded from the JSON file, which could lead to unexpected behavior or errors if the data is malformed. Consider adding input validation and error handling.",
+        "line_range": "lines 84-95",
+        "suggestion": "Use try-except blocks to catch specific exceptions and handle them accordingly. Validate the data before loading it into the level."
+      },
+      {
+        "type": "logic_bug",
+        "severity": "low",
+        "description": "The `addCloudSprite` method does not check if the coordinates are within the level boundaries before attempting to add the cloud sprite. This could lead to an `IndexError` if the coordinates are out of bounds.",
+        "line_range": "lines 106-113",
+        "suggestion": "Add a check to ensure the coordinates are within the level boundaries before attempting to add the cloud sprite."
+      },
+      {
+        "type": "logic_bug",
+        "severity": "low",
+        "description": "The `addPipeSprite` method does not check if the coordinates are within the level boundaries before attempting to add the pipe sprite. This could lead to an `IndexError` if the coordinates are out of bounds.",
+        "line_range": "lines 118-133",
+        "suggestion": "Add a check to ensure the coordinates are within the level boundaries before attempting to add the pipe sprite."
+      },
+      {
+        "type": "logic_bug",
+        "severity": "low",
+        "description": "The `addBushSprite` method does not check if the coordinates are within the level boundaries before attempting to add the bush sprite. This could lead to an `IndexError` if the coordinates are out of bounds.",
+        "line_range": "lines 138-143",
+        "suggestion": "Add a check to ensure the coordinates are within the level boundaries before attempting to add the bush sprite."
+      },
+      {
+        "type": "bad_practice",
+        "severity": "medium",
+        "description": "The `addCoinBox`, `addRandomBox`, `addCoin`, `addCoinBrick`, `addGoomba`, `addKoopa`, and `addRedMushroom` methods do not validate the input parameters before creating the corresponding entities. Consider adding input validation and error handling.",
+        "line_range": "lines 148-173",
+        "suggestion": "Use try-except blocks to catch specific exceptions and handle them accordingly. Validate the input parameters before creating the entities."
+      }
+    ],
+    "summary": "Combined analysis from chunks."
+  },
+  {
+    "file": "..\\..\\..\\..\\Downloads\\super-mario-python-master\\super-mario-python-master\\classes\\Sprites.py",
+    "issues": [
+      {
+        "type": "bad_practice",
+        "severity": "medium",
+        "description": "Hardcoded secrets: The code is loading JSON files from hardcoded URLs, which could lead to issues if the URLs are changed or if the files are not properly validated.",
+        "line_range": "5-7",
+        "suggestion": "Consider using environment variables or a configuration file to store the URLs."
+      },
+      {
+        "type": "logic_bug",
+        "severity": "low",
+        "description": "The code assumes that the JSON files will always have specific keys and values, but if the files are malformed or missing keys, the code may fail or produce unexpected results.",
+        "line_range": "15-20",
+        "suggestion": "Add error handling to handle unexpected JSON file formats."
+      }
+    ],
+    "summary": "Combined analysis from chunks."
+  },
+  {
+    "file": "..\\..\\..\\..\\Downloads\\super-mario-python-master\\super-mario-python-master\\classes\\Animation.py",
+    "issues": [
+      {
+        "type": "bad_practice",
+        "severity": "medium",
+        "description": "The class does not validate or sanitize user input for the 'images' parameter, which could lead to potential security issues if user-controlled data is used to construct the animation.",
+        "line_range": "3-3",
+        "suggestion": "Use a whitelist of allowed image formats or validate the input data to prevent potential security issues."
+      },
+      {
+        "type": "bad_practice",
+        "severity": "medium",
+        "description": "The class does not handle potential exceptions that may occur when accessing the 'images' list, which could lead to a crash or unexpected behavior.",
+        "line_range": "5-5",
+        "suggestion": "Add try-except blocks to handle potential exceptions when accessing the 'images' list."
+      },
+      {
+        "type": "logic_bug",
+        "severity": "low",
+        "description": "The 'idle' and 'inAir' methods do not check if the 'idleSprite' or 'airSprite' attributes are set before assigning them to the 'image' attribute, which could lead to a potential AttributeError if they are not set.",
+        "line_range": "14-16",
+        "suggestion": "Add checks to ensure the 'idleSprite' and 'airSprite' attributes are set before assigning them to the 'image' attribute."
+      }
+    ],
+    "summary": "Combined analysis from chunks."
+  },
+  {
+    "file": "..\\..\\..\\..\\Downloads\\super-mario-python-master\\super-mario-python-master\\classes\\Sprite.py",
+    "issues": [
+      {
+        "type": "bad_practice",
+        "severity": "medium",
+        "description": "The `redrawBackground` parameter is not validated or sanitized, which could lead to unexpected behavior if a malicious value is passed. Consider adding input validation to ensure it's a boolean value.",
+        "line_range": "5-5",
+        "suggestion": "Add a type hint and validation for `redrawBackground` to ensure it's a boolean value."
+      },
+      {
+        "type": "bad_practice",
+        "severity": "medium",
+        "description": "The `animation` parameter is not validated or sanitized, which could lead to unexpected behavior if a malicious value is passed. Consider adding input validation to ensure it's an instance of the expected class.",
+        "line_range": "4-4",
+        "suggestion": "Add a type hint and validation for `animation` to ensure it's an instance of the expected class."
+      },
+      {
+        "type": "logic_bug",
+        "severity": "low",
+        "description": "The `dimensions` variable is not necessary and can be calculated directly in the `screen.blit` call. This can improve code readability and reduce the risk of bugs.",
+        "line_range": "9-10",
+        "suggestion": "Remove the `dimensions` variable and calculate the position directly in the `screen.blit` call."
+      }
+    ],
+    "summary": "Combined analysis from chunks."
+  },
+  {
+    "file": "..\\..\\..\\..\\Downloads\\super-mario-python-master\\super-mario-python-master\\classes\\Tile.py",
+    "issues": [
+      {
+        "type": "bad_practice",
+        "severity": "medium",
+        "description": "The `except Exception` block is too broad and can catch and silence unexpected errors, making it difficult to diagnose issues. It's better to catch specific exceptions that you can handle meaningfully.",
+        "line_range": "6-6",
+        "suggestion": "Replace `except Exception` with more specific exception types, such as `except pygame.error` or `except ValueError`."
+      },
+      {
+        "type": "logic_bug",
+        "severity": "low",
+        "description": "The `drawRect` method does not handle the case where the `screen` argument is not a valid Pygame surface. This could lead to a `TypeError` if the method is called with an invalid argument.",
+        "line_range": "5-5",
+        "suggestion": "Add a type check for the `screen` argument, e.g., `if not isinstance(screen, pygame.Surface): raise ValueError('Invalid screen argument')`."
+      }
+    ],
+    "summary": "Combined analysis from chunks."
+  },
+  {
+    "file": "..\\..\\..\\..\\Downloads\\super-mario-python-master\\super-mario-python-master\\entities\\Coin.py",
+    "issues": [
+      {
+        "type": "bad_practice",
+        "severity": "medium",
+        "description": "Hardcoded secrets: The 'type' attribute is hardcoded as 'Item'. This could lead to issues if the type needs to be changed or if the type is not properly validated.",
+        "line_range": "10-10",
+        "suggestion": "Consider using a configuration file or a separate file to store the type, and validate the input."
+      }
+    ],
+    "summary": "Combined analysis from chunks."
+  },
+  {
+    "file": "..\\..\\..\\..\\Downloads\\super-mario-python-master\\super-mario-python-master\\entities\\EntityBase.py",
+    "issues": [
+      {
+        "type": "bad_practice",
+        "severity": "medium",
+        "description": "The class EntityBase has a lot of instance variables that are not validated or sanitized, which can lead to potential issues if not handled properly. For example, the 'traits' attribute is not validated in the updateTraits method.",
+        "line_range": "10-14",
+        "suggestion": "Consider using a more robust validation mechanism, such as type hinting and validation in the constructor, to ensure that only expected types are assigned to instance variables."
+      },
+      {
+        "type": "bad_practice",
+        "severity": "medium",
+        "description": "The class EntityBase has a lot of instance variables that are not initialized with default values, which can lead to potential issues if not handled properly. For example, the 'traits' attribute is initialized to None, but it's not clear what the default value should be.",
+        "line_range": "10-14",
+        "suggestion": "Consider initializing instance variables with default values to ensure that they are always in a consistent state."
+      },
+      {
+        "type": "logic_bug",
+        "severity": "low",
+        "description": "The applyGravity method does not handle the case where the entity's velocity is already at its maximum value. This could potentially lead to unexpected behavior.",
+        "line_range": "21-23",
+        "suggestion": "Consider adding a check to prevent the velocity from exceeding its maximum value."
+      }
+    ],
+    "summary": "Combined analysis from chunks."
+  },
+  {
+    "file": "..\\..\\..\\..\\Downloads\\super-mario-python-master\\super-mario-python-master\\classes\\Maths.py",
+    "issues": [
+      {
+        "type": "bad_practice",
+        "severity": "low",
+        "description": "The Vec2D class does not perform any validation on the input values for x and y. This could lead to unexpected behavior if invalid values are passed.",
+        "line_range": "lines 2-3",
+        "suggestion": "Consider adding validation for the input values to ensure they are within expected ranges or formats."
+      }
+    ],
+    "summary": "Combined analysis from chunks."
+  },
+  {
+    "file": "..\\..\\..\\..\\Downloads\\super-mario-python-master\\super-mario-python-master\\entities\\CoinBrick.py",
+    "issues": [
+      {
+        "type": "bad_practice",
+        "severity": "medium",
+        "description": "Hardcoded secrets (sound, dashboard) can be a security risk if not properly sanitized.",
+        "line_range": "14-15",
+        "suggestion": "Consider using environment variables or a secure configuration file to store sensitive data."
+      }
+    ],
+    "summary": "Combined analysis from chunks."
+  },
+  {
+    "file": "..\\..\\..\\..\\Downloads\\super-mario-python-master\\super-mario-python-master\\entities\\Item.py",
+    "issues": [
+      {
+        "type": "bad_practice",
+        "severity": "medium",
+        "description": "Hardcoded secrets: The code uses hardcoded secrets (e.g., './img/font.png') which can be a security risk if an attacker can access these files.",
+        "line_range": "5-5",
+        "suggestion": "Use environment variables or a secure configuration file to store sensitive data."
+      }
+    ],
+    "summary": "Combined analysis from chunks."
+  },
+  {
+    "file": "..\\..\\..\\..\\Downloads\\super-mario-python-master\\super-mario-python-master\\entities\\Goomba.py",
+    "issues": [
+      {
+        "type": "bad_practice",
+        "severity": "medium",
+        "description": "Hardcoded secrets (sound.brick_bump) should be stored in a secure configuration file or environment variable.",
+        "line_range": "34-35",
+        "suggestion": "Consider using a secure configuration file or environment variable to store secrets."
+      }
+    ],
+    "summary": "Combined analysis from chunks."
+  },
+  {
+    "file": "..\\..\\..\\..\\Downloads\\super-mario-python-master\\super-mario-python-master\\classes\\Collider.py",
+    "issues": [
+      {
+        "type": "bad_practice",
+        "severity": "medium",
+        "description": "Using bare `except` clause can mask any type of exception, including potential security vulnerabilities. It's recommended to catch specific exceptions instead.",
+        "line_range": "lines 14-15",
+        "suggestion": "Catch specific exceptions instead of using bare `except` clause."
+      },
+      {
+        "type": "bad_practice",
+        "severity": "medium",
+        "description": "Hardcoded secrets (e.g., `32`) can be a security risk if they are used to generate cryptographic keys or for other sensitive operations.",
+        "line_range": "lines 34-35",
+        "suggestion": "Avoid hardcoding secrets and consider using environment variables or a secure configuration file instead."
+      }
+    ],
+    "summary": "Combined analysis from chunks."
+  },
+  {
+    "file": "..\\..\\..\\..\\Downloads\\super-mario-python-master\\super-mario-python-master\\classes\\EntityCollider.py",
+    "issues": [
+      {
+        "type": "bad_practice",
+        "severity": "medium",
+        "description": "The class EntityCollider has a tight coupling with the entity object. This can make it difficult to change or replace the entity object without affecting the EntityCollider class.",
+        "line_range": "1-2",
+        "suggestion": "Consider using dependency injection or abstraction to decouple the EntityCollider class from the entity object."
+      },
+      {
+        "type": "logic_bug",
+        "severity": "medium",
+        "description": "The determineSide method has a complex logic that can be difficult to understand and maintain. It would be better to break it down into smaller methods with simpler logic.",
+        "line_range": "23-31",
+        "suggestion": "Consider breaking down the determineSide method into smaller methods with simpler logic."
+      }
+    ],
+    "summary": "Combined analysis from chunks."
+  },
+  {
+    "file": "..\\..\\..\\..\\Downloads\\super-mario-python-master\\super-mario-python-master\\entities\\Mushroom.py",
+    "issues": [
+      {
+        "type": "bad_practice",
+        "severity": "medium",
+        "description": "Hardcoded secrets: The 'sound' parameter in the RedMushroom class is not validated or sanitized, which could lead to potential security issues.",
+        "line_range": "14-14",
+        "suggestion": "Validate and sanitize the 'sound' parameter to ensure it only contains expected values."
+      }
+    ],
+    "summary": "Combined analysis from chunks."
+  },
+  {
+    "file": "..\\..\\..\\..\\Downloads\\super-mario-python-master\\super-mario-python-master\\entities\\Koopa.py",
+    "issues": [
+      {
+        "type": "bad_practice",
+        "severity": "medium",
+        "description": "The Koopa class has a tight coupling with the level object, which can lead to tight coupling and make the code harder to maintain. Consider using dependency injection to decouple the Koopa class from the level object.",
+        "line_range": "14-15",
+        "suggestion": "Use dependency injection to inject the level object into the Koopa class instead of creating a tight coupling."
+      },
+      {
+        "type": "bad_practice",
+        "severity": "medium",
+        "description": "The Koopa class has a tight coupling with the sprite collection, which can lead to tight coupling and make the code harder to maintain. Consider using dependency injection to decouple the Koopa class from the sprite collection.",
+        "line_range": "9-10",
+        "suggestion": "Use dependency injection to inject the sprite collection into the Koopa class instead of creating a tight coupling."
+      },
+      {
+        "type": "logic_bug",
+        "severity": "low",
+        "description": "The sleepingInShell method does not handle the case where the timer exceeds the timeAfterDeath value, causing the Koopa to become active again without any animation.",
+        "line_range": "43-46",
+        "suggestion": "Add a check to handle the case where the timer exceeds the timeAfterDeath value and reset the timer to 0."
+      },
+      {
+        "type": "bad_practice",
+        "severity": "medium",
+        "description": "The Koopa class uses a magic number (1.25) in the __init__ method, which can make the code harder to understand and maintain. Consider defining a constant for this value.",
+        "line_range": "6",
+        "suggestion": "Define a constant for the value 1.25 to make the code more readable and maintainable."
+      }
+    ],
+    "summary": "Combined analysis from chunks."
+  },
+  {
+    "file": "..\\..\\..\\..\\Downloads\\super-mario-python-master\\super-mario-python-master\\entities\\CoinBox.py",
+    "issues": [
+      {
+        "type": "bad_practice",
+        "severity": "medium",
+        "description": "The use of the `copy` module is not necessary in this case, as the `self.animation` attribute is already a reference to the sprite animation. This can be simplified to `self.animation = self.spriteCollection.get('CoinBox').animation`.",
+        "line_range": "9-9",
+        "suggestion": "Remove the unnecessary `copy` import and assignment."
+      },
+      {
+        "type": "bad_practice",
+        "severity": "medium",
+        "description": "The `self.item` attribute is created with `Item(spriteCollection, screen, self.rect.x, self.rect.y)` but its `spawnCoin` method is called with `cam` as an argument. However, the `Item` class is not shown in the provided code, so it's unclear if it's designed to handle `cam` as an argument. This could lead to a potential issue if `Item` expects a different type of argument.",
+        "line_range": "17-17",
+        "suggestion": "Review the `Item` class to ensure it's designed to handle `cam` as an argument, or modify the `spawnCoin` method to accept the correct argument type."
+      },
+      {
+        "type": "logic_bug",
+        "severity": "low",
+        "description": "The `self.time` attribute is incremented in two different places, which could lead to inconsistent behavior. It's better to have a single point of truth for updating `self.time`.",
+        "line_range": "24-25, 31-32",
+        "suggestion": "Consolidate the `self.time` updates into a single place."
+      },
+      {
+        "type": "bad_practice",
+        "severity": "low",
+        "description": "The `self.rect` attribute is not explicitly defined in the class, but it's used in several places. It's better to define it in the `__init__` method to ensure it's always set.",
+        "line_range": "5-5",
+        "suggestion": "Define `self.rect` in the `__init__` method."
+      }
+    ],
+    "summary": "Combined analysis from chunks."
+  },
+  {
+    "file": "..\\..\\..\\..\\Downloads\\super-mario-python-master\\super-mario-python-master\\entities\\RandomBox.py",
+    "issues": [
+      {
+        "type": "bad_practice",
+        "severity": "medium",
+        "description": "Hardcoded secrets: The 'RedMushroom' item is hardcoded, which can lead to security issues if this item is used to store sensitive data.",
+        "line_range": "14-14",
+        "suggestion": "Consider using a configuration file or environment variables to store sensitive data."
+      }
+    ],
+    "summary": "Combined analysis from chunks."
+  },
+  {
+    "file": "..\\..\\..\\..\\Downloads\\super-mario-python-master\\super-mario-python-master\\classes\\Menu.py",
+    "issues": [
+      {
+        "type": "bad_practice",
+        "severity": "medium",
+        "description": "The code uses hardcoded secrets (e.g., music and sfx settings) which can be a security risk if not properly handled.",
+        "line_range": "lines 34-37",
+        "suggestion": "Consider using environment variables or a secure configuration file to store sensitive data."
+      },
+      {
+        "type": "bad_practice",
+        "severity": "medium",
+        "description": "The code uses a hardcoded path to load settings from a file, which can be a security risk if the file is not properly validated.",
+        "line_range": "lines 43-45",
+        "suggestion": "Consider using a secure configuration file or environment variables to store settings, and validate the file path before loading settings."
+      },
+      {
+        "type": "logic_bug",
+        "severity": "low",
+        "description": "The code does not properly handle the case where the user presses the 'back' button in the settings menu, which can cause unexpected behavior.",
+        "line_range": "lines 123-125",
+        "suggestion": "Add proper handling for the 'back' button in the settings menu to prevent unexpected behavior."
+      }
+    ],
+    "summary": "Combined analysis from chunks."
+  },
+  {
+    "file": "..\\..\\..\\..\\Downloads\\super-mario-python-master\\super-mario-python-master\\classes\\Sound.py",
+    "issues": [
+      {
+        "type": "bad_practice",
+        "severity": "medium",
+        "description": "Hardcoded paths to sound files may lead to issues if the application is deployed to a different environment.",
+        "line_range": "lines 5-15",
+        "suggestion": "Consider using a configuration file or environment variables to store the paths to sound files."
+      }
+    ],
+    "summary": "Combined analysis from chunks."
+  },
+  {
+    "file": "..\\..\\..\\..\\Downloads\\super-mario-python-master\\super-mario-python-master\\entities\\Mario.py",
+    "issues": [
+      {
+        "type": "bad_practice",
+        "severity": "medium",
+        "description": "Hardcoded secrets: The code uses hardcoded secrets such as 'coin', 'bump', 'powerup', 'pipe', 'death' in the sound effects. These should be stored in a secure configuration file or environment variable.",
+        "line_range": "lines 34-36",
+        "suggestion": "Store secrets in a secure configuration file or environment variable."
+      },
+      {
+        "type": "bad_practice",
+        "severity": "medium",
+        "description": "Magic numbers: The code uses magic numbers such as 0.8, 32, 64, 100, 1, 20, 60, 128, 500, 20. These should be replaced with named constants for better readability and maintainability.",
+        "line_range": "lines 14, 17, 23, 25, 30, 33, 41, 44, 46, 51, 54",
+        "suggestion": "Replace magic numbers with named constants."
+      },
+      {
+        "type": "logic_bug",
+        "severity": "low",
+        "description": "The code does not handle the case where the player's position is outside the screen boundaries. This could cause unexpected behavior or crashes.",
+        "line_range": "lines 52-55",
+        "suggestion": "Add boundary checking for the player's position."
+      }
+    ],
+    "summary": "Combined analysis from chunks."
+  },
+  {
+    "file": "..\\..\\..\\..\\Downloads\\super-mario-python-master\\super-mario-python-master\\classes\\Camera.py",
+    "issues": [
+      {
+        "type": "bad_practice",
+        "severity": "medium",
+        "description": "Hardcoded secrets: The code does not follow the principle of least privilege. The entity object is not properly validated, which could lead to unauthorized access to sensitive data.",
+        "line_range": "5-6",
+        "suggestion": "Use dependency injection or a secure configuration file to store sensitive data."
+      }
+    ],
+    "summary": "Combined analysis from chunks."
+  },
+  {
+    "file": "..\\..\\..\\..\\Downloads\\super-mario-python-master\\super-mario-python-master\\classes\\Input.py",
+    "issues": [
+      {
+        "type": "vulnerability",
+        "severity": "high",
+        "description": "The use of `pygame.event.get()` without proper validation can lead to SQL injection attacks.",
+        "line_range": "14-15",
+        "suggestion": "Use `pygame.event.get()` with proper validation and sanitization of user input."
+      },
+      {
+        "type": "bad_practice",
+        "severity": "medium",
+        "description": "Hardcoded secrets (e.g., `K_LEFT`, `K_RIGHT`, etc.) can be easily discovered by an attacker.",
+        "line_range": "23-25",
+        "suggestion": "Use environment variables or a secure configuration file to store secrets."
+      },
+      {
+        "type": "logic_bug",
+        "severity": "low",
+        "description": "The `checkForQuitAndRestartInputEvents` method can cause the program to exit unexpectedly if an event is not handled properly.",
+        "line_range": "38-41",
+        "suggestion": "Add proper error handling and logging to ensure the program exits cleanly in case of unexpected events."
+      }
+    ],
+    "summary": "Combined analysis from chunks."
+  },
+  {
+    "file": "..\\..\\..\\..\\Downloads\\super-mario-python-master\\super-mario-python-master\\classes\\Pause.py",
+    "issues": [
+      {
+        "type": "bad_practice",
+        "severity": "medium",
+        "description": "Hardcoded secrets: The code uses hardcoded secrets (e.g., image paths) which can be a security risk if an attacker can access the code.",
+        "line_range": "5-6",
+        "suggestion": "Consider using environment variables or configuration files to store sensitive data."
+      },
+      {
+        "type": "bad_practice",
+        "severity": "medium",
+        "description": "Lack of input validation: The code does not validate user input (e.g., event.key) which can lead to unexpected behavior or security vulnerabilities.",
+        "line_range": "43-45",
+        "suggestion": "Implement input validation and sanitization to ensure the code behaves as expected."
+      },
+      {
+        "type": "logic_bug",
+        "severity": "low",
+        "description": "The createBackgroundBlur method is not used anywhere in the code, which can lead to unnecessary computation.",
+        "line_range": "50-51",
+        "suggestion": "Remove unused code to improve performance and maintainability."
+      }
+    ],
+    "summary": "Combined analysis from chunks."
+  },
+  {
+    "file": "..\\..\\..\\..\\Downloads\\super-mario-python-master\\super-mario-python-master\\classes\\GaussianBlur.py",
+    "issues": [
+      {
+        "type": "bad_practice",
+        "severity": "medium",
+        "description": "The class name `GaussianBlur` suggests it's a security-related class, but it's not clear what kind of security it provides. It would be better to rename it to something more descriptive.",
+        "line_range": "1-1",
+        "suggestion": "Rename the class to something more descriptive, such as `ImageFilter` or `GaussianImageBlur`."
+      }
+    ],
+    "summary": "Combined analysis from chunks."
+  }
+]
